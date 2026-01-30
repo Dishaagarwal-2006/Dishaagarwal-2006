@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Dishaagarwal-2006
-- 👀 I’m interested in ...artificial intelligence 
+- 👀 I’m interested in ...Machine learning 
 - 🌱 I’m currently learning ...python language 
 - 💞️ I’m looking to collaborate on ...AI and ML 
 - 📫 How to reach me ...iamdishaagarwal11@gamil.com 
